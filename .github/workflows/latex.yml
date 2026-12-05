@@ -3,7 +3,7 @@ name: Build LaTeX CVs
 on: [push, pull_request]
 
 env:
-  TEXINPUTS: ./libtex//:
+  TEXINPUTS: "./libtex//:"
 
 jobs:
   build:
