@@ -1,5 +1,6 @@
-[![LaTeX](https://img.shields.io/badge/LaTeX-00A0A0?logo=latex&logoColor=fff)](#)
-[![License: LPPL](https://img.shields.io/badge/license-LPPL-blue.svg)](https://www.latex-project.org/lppl/)
+<a href="https://github.com/kougioulis/cv/actions/workflows/latex.yml"><img src="https://github.com/kougioulis/cv/actions/workflows/latex.yml/badge.svg" alt="CI" /></a>
+<img src="https://img.shields.io/badge/LaTeX-00A0A0?logo=latex&logoColor=fff" alt="LaTeX" />
+<a href="https://www.latex-project.org/lppl/"><img src="https://img.shields.io/badge/license-LPPL-blue.svg" alt="License: LPPL" /></a>
 
 Source code for my cv. 
 
