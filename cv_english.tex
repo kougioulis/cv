@@ -17,7 +17,7 @@
 \usepackage{url}                                    % to typeset URLs
 \usepackage{soul}                                   % for highlighting text
 \usepackage[symbol]{footmisc}                       % for footnotes
-\usepackage[scale=0.75]{geometry}                   % adjust page margins
+\usepackage[scale=0.8]{geometry}                   % adjust page margins
 \setlength{\hintscolumnwidth}{2.5cm}                % if you want to change the width of the column with the dates
 \setlength{\makecvtitlenamewidth}{10cm}             % for the 'classic' style, if you want to force the width allocated to your name and avoid line breaks. be careful though, the length is normally calculated to avoid any overlap with your personal info; use this at your own typographical risks...
 
@@ -57,8 +57,8 @@
 \extrainfo{\github{https://github.com/kougioulis} ~ \linkedin{https://linkedin.com/in/nikolaos-kougioulis-528364236} ~ \mail{nkougioulis95@gmail.com} \\   
    \href{https://nkougioulis.com}{nkougioulis.com} \\
    %Nationality: Greek \\
-   Location: Thessaloniki, Greece \\
-   Open to relocation/ remote\\
+   Location: Genève / Thessaloniki \\
+   EU citizen -- Open to relocation (or remote)\\
 }
 %\photo[64pt][0.4pt]{picture}                       % optional, remove / comment the line if not wanted; '64pt' is the height the picture must be resized to, 0.4pt is the thickness of the frame around it (put it to 0pt for no frame) and 'picture' is the name of the picture file
 
@@ -97,42 +97,56 @@
 }
 
 %\vspace{-25pt}
+\section{Summary}
+\cvitem{}{\footnotesize Applied Scientist in Machine Learning (ML), Deep Learning (DL), and Causal AI \& Artificial Intelligence. Production experience shipping end-to-end ML pipelines for a clinical AI (SaMD) startup, and Causal AI with Huawei Ireland Research Centre that supported a €2.5M EIC award. Background in Computer Science (MSc) and Mathematics (BSc).}
+
 \section{Experience}
 
 \iflong
-\cventry[8pt]{Oct 2023 -- Present}{Research Engineer}
+\cventry[6pt]{May 2026 -- Present}{Data Scientist}
+{\href{https://aisthesismed.com}{Aisthesis Medical}}
+{London (Remote)}{United Kingdom}{
+Contributing to the development of VIOSync®, a SaMD clinical decision-support engine using explainable AI and digital patient twins to predict sepsis and patient deterioration from multimodal EHR data:
+\begin{itemize}[leftmargin=1em,noitemsep]
+   \item Delivered reliable patient-deterioration prediction at a 48-hour horizon, outperforming standard-of-care clinical scores (NEWS2, qSOFA) and competing solutions
+   \item Built end-to-end ML pipelines over multi-source EHR data on tens of thousands of patients, from ETL to model training, deployment \& post-deployment monitoring
+   \item Engineered reproducible MLOps workflows (MLflow, Docker, FastAPI, CI/CD) under GMLP \& SDLC
+   \item Delivered production-ready models in a regulated (SaMD) setting within an Agile team
+\end{itemize}
+\textbf{Stack:} PyTorch, MLflow, Delta Lake, PyArrow, FastAPI, Docker, GitHub Actions, SQL, GCP, Jira
+}
+
+\cventry[8pt]{Oct 2023 -- Mar 2026}{Research Engineer}
 {\href{https://forth.gr/en/home/}{Foundation for Research \& Technology Hellas}}
 {Heraklion}{Greece}{
-Contributed to \textbf{\(\sim\)300K€} private funding for industrial AI research. Developed methods for Causal AI:
+Funded collaboration with Huawei Technologies Ireland under industrial, proprietary R\&D combining Causal AI, ML \& DL. Worked with international technical \& non-technical stakeholders, under recurrent reviews. Deliverables contributed to supporting successful €2.5M \href{https://eic.ec.europa.eu/news/eic-selects-40-new-transition-projects-bring-research-results-closer-market-2026-02-09_en}{EIC Transition award} on Causal AI.
 \begin{itemize}[leftmargin=1em,noitemsep]
-   \item Built \textit{foundation models} for \textit{causal discovery} on time-series data  
+   \item Built \textit{foundation models} for \textit{causal discovery} on time-series telecommunication data 
    \item Designed algorithms for \textit{causal digital twin simulation}, \textit{root cause analysis}, and \textit{counterfactual decision optimization}
-   \item Achieved \textit{target KPIs} (Precision, Recall > 0.9) on data cases
-   \item Delivered production-ready pipeline under recurring executive reviews
-   \item Technical results contributed to supporting successful \textbf{2.5M€} \href{https://eic.ec.europa.eu/news/eic-selects-40-new-transition-projects-bring-research-results-closer-market-2026-02-09_en}{EIC Transition award} on Causal AI for Optimal Decision Making. 
+   \item Achieved target KPIs (Precision, Recall > 0.9) on industrial time-series cases
+   \item Delivered a production-ready pipeline under recurring executive reviews
 \end{itemize}
-\textbf{Areas:} \textbullet{} Causal AI \textbullet{} Deep Learning \textbullet{} Machine Learning \newline{}
-\textbf{Skills:} \textbullet{} Python \textbullet{} PyTorch \textbullet{} Pandas \textbullet{} NumPy \textbullet{} Scikit-learn \textbullet{} Git \textbullet{} Software Engineering
+\textbf{Stack:} Python, PyTorch, NumPy, Pandas, Sklearn, Wandb, CUDA, Git
 }
 \else
-\cventry[8pt]{Oct 2023 -- Present}{Research Engineer}
+\cventry[6pt]{May 2026 -- Present}{Data Scientist}
+{\href{https://aisthesismed.com}{Aisthesis Medical}}
+{London (Remote)}{United Kingdom}{
+Development of VIOSync®, a SaMD clinical AI support tool on patient deterioration from multimodal EHR data, from data processing to training \& deployment.
+}
+\cventry[6pt]{Oct 2023 -- Mar 2026}{Research Engineer}
 {\href{https://forth.gr/en/home/}{Foundation for Research \& Technology Hellas}}
 {Heraklion}{Greece}{
-Developed causal AI methods for time-series modeling under industrial research funding.
+Causal AI foundation models for time series under funding by Huawei Ireland Research Centre.
 }
 \fi
 
-\cventry[2pt]{Sep 2022 -- Jun 2025}{Teaching Assistant, Department of Computer Science}{University of Crete}{Greece}{}{%
-\begin{itemize}[leftmargin=1em,noitemsep]
-    \item \textbf{CS-487 Introduction to Artificial Intelligence} (Fall 2023,24) - Prof. Ioannis Tsamardinos; 4th year course.
-    \item \textbf{CS-119 Linear Algebra} (Spring 2023,24,25) - Prof. Ioannis Tsamardinos; 1st year course.
-    \item \textbf{CS-100 Introduction to Computer Science} (Fall 2022) - Assist. Prof. Polyvios Pratikakis; 1st year course.
-\end{itemize}
+\cventry[6pt]{Sep 2022 -- Jun 2024}{Teaching Assistant}{\href{https://csd.uoc.gr/CSD/index.jsp?lang=en}{Department of Computer Science}, University of Crete}{Greece}{}{%
+Teaching Assistant for CS-487 (Introduction to AI), CS-119 (Linear Algebra), CS-100 (Introduction to Computer Science). Duties included exams preparation, lecturing \& grading.
 }
 
-\cventry[8pt]{Aug -- Oct 2017}{Data Analyst Intern}{\href{https://psyt.co.uk}{Psychological Technologies Ltd}}{London}{United Kingdom}{%
-Successfully extracted, analyzed and presented key wellbeing indicators from real data, collected using the Experience Sampling Method (ESM) via a proprietary mobile app. \newline{}
-\textbf{Skills:} \textbullet{} Data analysis \textbullet{} Data storytelling \textbullet{} R
+\cventry[6pt]{Aug -- Oct 2017}{Data Analyst Intern}{\href{https://psyt.co.uk}{Psychological Technologies Ltd}}{London}{United Kingdom}{%
+Analyzed and presented wellbeing indicators from mobile-app experience-sampling data (R).
 }
 
 \section{Education}
@@ -143,16 +157,9 @@ Successfully extracted, analyzed and presented key wellbeing indicators from rea
 \textbf{Areas:} \textbullet{} Causal AI \textbullet{} Machine Learning \textbullet{} Deep Learning
 }  % arguments 3 to 6 can be left empty
 
-\cventry[8pt]{Nov 2021}{BSc in Mathematics}{\href{https://math.auth.gr/en/}{Department of Mathematics}, \href{https://auth.gr/en/}{Aristotle University of Thessaloniki}}{Greece}{}{
+\cventry[8pt]{Nov 2021}{BSc in Mathematics}{\href{https://math.auth.gr/en/}{Department of Mathematics}, \href{https://auth.gr/en/}{University of Thessaloniki}}{Greece}{}{
 \textbf{Areas:} \textbullet{} Pure Mathematics \textbullet{} Applied Mathematics \newline{}
 }
-
-\iflong
-\section{Military Service}
-\cventry[8pt]{}{Military obligations fulfilled}{}{}{}{}
-\else
-%
-\fi
 
 %\iflong
 \section{Publications \& Manuscripts}
@@ -163,18 +170,30 @@ Successfully extracted, analyzed and presented key wellbeing indicators from rea
 \footnotetext[1]{\label{alphabetic} Authors contributed equally to this work.}
 
 %\vspace{2pt}
-\cvitem{arXiv preprint 2026}{%
-\textbf{\href{https://arxiv.org/abs/2602.18662}{Large Causal Models for Temporal Causal Discovery}} \newline{}%
-\ul{Nikolaos Kougioulis}, Nikolaos Gkorgkolis, MingXue Wang, Bora Caglayan, Dario Simionato, Andrea Tonon \& Ioannis Tsamardinos (arXiv \href{https://arxiv.org/abs/2602.18662}{2602.18662}).%
+\cvitem{ECML PKDD 2026}{%
+\textbf{\href{https://link.springer.com/chapter/10.1007/978-3-032-37676-3_24}{Large Causal Models for Temporal Causal Discovery}} \newline{}%
+\ul{Nikolaos Kougioulis}, Nikolaos Gkorgkolis, MingXue Wang, Bora Caglayan, Dario Simionato, Andrea Tonon \& Ioannis Tsamardinos.%
 }
 \cvitem{arXiv preprint 2025}{%
 \textbf{\href{https://arxiv.org/abs/2506.02084}{Temporal Causal-based Simulation for Realistic Time-series Generation}}\newline{}%
 Nikolaos Gkorgkolis, \ul{Nikolaos Kougioulis}\footnotemark[1], MingXue Wang, Bora Caglayan, Andrea Tonon, Dario Simionato \& Ioannis Tsamardinos (arXiv \href{https://arxiv.org/abs/2506.02084}{2506.02084}).%
 }
-%\cvitem{MSc Dissertation}{%
-%\textbf{\href{https://github.com/kougioulis/thesis}{Large Causal Models for Temporal Causal Discovery}}\newline{}%
-%\ul{Nikolaos Kougioulis}.
-%}
+
+\section{Skills}
+\cvitem[2pt]{ML / DL}{PyTorch, Sklearn, foundation models, synthetic data generation, explainability (xAI), A/B testing}
+\cvitem[2pt]{Data}{Pandas, NumPy, PyArrow, Delta Lake, SQL, ETL, EHR data, data visualization \& storytelling}
+\cvitem[2pt]{MLOps}{ML pipelines, MLflow, Wandb, FastAPI, Docker, CI/CD (GitHub Actions), pytest, Git, Linux, GCP, CUDA}
+\cvitem[2pt]{Practices}{SaMD, Good Machine Learning Practice (GMLP), ML lifecycle management, post-deployment monitoring, SDLC, Agile/Scrum (Jira)}
+\cvitem[2pt]{Languages}{Python, SQL, R, C}
+\cvitem[2pt]{LLM-Assisted Coding}{Claude Code, Copilot, Windsurf}
+\cvitem[2pt]{Spoken}{English (IELTS Academic 8.0/9.0, ECPE C2), French (DELF B2, enrolled DALF C1), Greek (Native)}
+
+\iflong
+\section{Military Service}
+\cventry[8pt]{}{Military obligations fulfilled}{}{}{}{}
+\else
+%
+\fi
 
 %\iflong
 %\section{Teaching Assistanships}
@@ -195,18 +214,9 @@ Nikolaos Gkorgkolis, \ul{Nikolaos Kougioulis}\footnotemark[1], MingXue Wang, Bor
 %\fi
 
 
-\section{Skills}
-\cvitem[2pt]{Languages}{\textbullet{} English (Proficient) \textbullet{} French (Upper Intermediate) \textbullet{} Greek (Native)}
-\cvitem[2pt]{Prog.}{Python (PyTorch, NumPy, Pandas, Scikit-learn), SQL, C}
-\cvitem[2pt]{Tools}{git, vim, Linux, Powerpoint}
-
-
 \iflong
-\section{Awards \& Distinctions}
-\cventry[2pt]{Jul 2019}{\href{https://qa.auth.gr/el/distinction/11397}{3rd Place Overall in Formula Student ATA 2019}}{}{}{}{%
-Part of the \href{https://aristurtle.gr/}{arist.u.r.t.le} team, represented Aristotle University of Thessaloniki in international competitions. \newline{}
-}
-%\cvitem[2pt]{'12}{OSSWC 2012 Award of Merit}
+\section{Distinctions}
+\cvitem[2pt]{Jul 2019}{\href{https://qa.auth.gr/el/distinction/11397}{3rd Place Overall, Formula Student ATA 2019} (\href{https://aristurtle.gr/}{arist.u.r.t.le} team, University of Thessaloniki).}
 \fi
 
 
@@ -218,7 +228,7 @@ Part of the \href{https://aristurtle.gr/}{arist.u.r.t.le} team, represented Aris
 %\bibliographystylemisc{plain}
 %\bibliographymisc{publications}           % 'publications' is the name of a BibTeX file
 
-\vspace{18em}
+\vspace{1em}
 Last Updated: \today
 \end{document}
 
