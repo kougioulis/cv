@@ -1,0 +1,16 @@
+name: Build LaTeX CVs
+
+on: [push, pull_request]
+
+env:
+  TEXINPUTS: ./libtex//:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: xu-cheng/latex-action@v3
+        with:
+          root_file: cv_*.tex
+          glob_root_file: true
